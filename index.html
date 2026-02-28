@@ -1,0 +1,333 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Brew Haven Café | Kukarhalli</title>
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:700|Open+Sans:400,600&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--brown: #6F4E37;
+			--cream: #FFF8E7;
+			--beige: #D9B382;
+			--green: #355C4A;
+			--orange: #FFB347;
+		}
+		body {
+			margin: 0;
+			font-family: 'Open Sans', Arial, sans-serif;
+			background: var(--cream);
+			color: var(--brown);
+		}
+		.navbar {
+			background: var(--beige);
+			display: flex;
+			justify-content: center;
+			gap: 1.5rem;
+			padding: 0.75rem 0;
+			position: sticky;
+			top: 0;
+			z-index: 10;
+		}
+		.navbar a, .navbar button {
+			color: var(--brown);
+			background: none;
+			border: none;
+			font-weight: 600;
+			font-size: 1rem;
+			text-decoration: none;
+			cursor: pointer;
+			padding: 0.5rem 1rem;
+			border-radius: 20px;
+			transition: background 0.2s, color 0.2s;
+		}
+		.navbar a:hover, .navbar button:hover {
+			background: var(--orange);
+			color: var(--brown);
+		}
+		.hero {
+			background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+			min-height: 320px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			border-bottom-left-radius: 32px;
+			border-bottom-right-radius: 32px;
+			box-shadow: 0 4px 24px rgba(111, 78, 55, 0.10);
+		}
+		.hero-text {
+			background: rgba(255, 248, 231, 0.92);
+			padding: 2rem 2.5rem;
+			border-radius: 18px;
+			text-align: center;
+			max-width: 500px;
+		}
+		.hero-text h1 {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 2.2rem;
+			margin: 0 0 1rem 0;
+			color: var(--brown);
+		}
+		.hero-text p {
+			font-size: 1.1rem;
+			color: var(--green);
+			margin: 0;
+		}
+		main {
+			max-width: 900px;
+			margin: 2rem auto;
+			background: #fff;
+			border-radius: 16px;
+			box-shadow: 0 2px 12px rgba(111, 78, 55, 0.08);
+			padding: 2rem 1.5rem;
+		}
+		h2 {
+			font-family: 'Montserrat', sans-serif;
+			color: var(--green);
+			margin-top: 0;
+		}
+		.menu-table {
+			width: 100%;
+			border-collapse: collapse;
+			margin-top: 1rem;
+		}
+		.menu-table th, .menu-table td {
+			padding: 0.75rem;
+			border-bottom: 1px solid var(--beige);
+			text-align: left;
+		}
+		.menu-table th {
+			background: var(--beige);
+			color: var(--brown);
+		}
+		.gallery {
+			display: flex;
+			gap: 1rem;
+			flex-wrap: wrap;
+			margin-top: 1rem;
+		}
+		.gallery img {
+			width: 180px;
+			height: 120px;
+			object-fit: cover;
+			border-radius: 8px;
+			box-shadow: 0 1px 6px rgba(111, 78, 55, 0.10);
+		}
+		.caption {
+			text-align: center;
+			font-size: 0.95rem;
+			color: var(--green);
+			margin-top: 0.3rem;
+		}
+		.whatsapp-btn {
+			display: inline-block;
+			background: var(--green);
+			color: #fff;
+			padding: 0.75rem 1.5rem;
+			border-radius: 25px;
+			text-decoration: none;
+			font-weight: bold;
+			margin: 1rem 0;
+			transition: background 0.2s;
+		}
+		.whatsapp-btn:hover {
+			background: var(--orange);
+			color: var(--brown);
+		}
+		.booking-form {
+			max-width: 400px;
+			margin: 1.5rem auto 0 auto;
+			background: var(--cream);
+			padding: 1.5rem;
+			border-radius: 12px;
+			box-shadow: 0 1px 6px rgba(111, 78, 55, 0.08);
+			display: flex;
+			flex-direction: column;
+			gap: 1rem;
+		}
+		.booking-form input, .booking-form select {
+			padding: 0.7rem;
+			border: 1px solid var(--beige);
+			border-radius: 6px;
+			font-size: 1rem;
+		}
+		.booking-form button {
+			background: var(--orange);
+			color: var(--brown);
+			border: none;
+			padding: 0.8rem;
+			border-radius: 20px;
+			font-weight: bold;
+			font-size: 1rem;
+			cursor: pointer;
+			transition: background 0.2s;
+		}
+		.booking-form button:hover {
+			background: var(--green);
+			color: #fff;
+		}
+		.success-message {
+			text-align: center;
+			color: var(--green);
+			font-weight: bold;
+			margin-top: 1rem;
+		}
+		@media (max-width: 700px) {
+			main {
+				padding: 1rem 0.5rem;
+			}
+			.gallery {
+				flex-direction: column;
+				align-items: center;
+			}
+			.gallery img {
+				width: 90vw;
+				height: 160px;
+			}
+			.hero-text {
+				padding: 1.2rem 0.7rem;
+			}
+		}
+	</style>
+</head>
+<body>
+	<nav class="navbar">
+		<a href="#home" onclick="showSection('home')">Home</a>
+		<a href="#menu" onclick="showSection('menu')">Menu</a>
+		<a href="#address" onclick="showSection('address')">Address & Location</a>
+		<a href="#gallery" onclick="showSection('gallery')">Gallery</a>
+		<a href="https://wa.me/919876543210" target="_blank">WhatsApp</a>
+		<button onclick="showSection('booking')">Book a Table</button>
+	</nav>
+
+	<div id="home-section">
+		<div class="hero">
+			<div class="hero-text">
+				<h1>Welcome to Brew Haven Café</h1>
+				<p>
+					Nestled in the heart of Kukarhalli, Brew Haven Café is your cozy escape from the everyday rush.<br>
+					Our story began with a love for great coffee and a dream to create a space where everyone feels at home.<br>
+					With warm lighting, soft music, and comfortable seating, Brew Haven is the perfect place to relax, work, or catch up with friends.
+				</p>
+			</div>
+		</div>
+		<main>
+			<h2>About & Ambience</h2>
+			<p>
+				Whether you’re a student, a professional, or just looking for a peaceful corner, our café invites you to unwind and enjoy the moment.<br>
+				Enjoy free Wi-Fi, a budget-friendly menu, and a welcoming atmosphere designed for comfort and connection.
+			</p>
+		</main>
+	</div>
+
+	<div id="menu-section" style="display:none">
+		<main>
+			<h2>Menu</h2>
+			<table class="menu-table">
+				<tr><th>Coffee</th><th>Price (INR)</th></tr>
+				<tr><td>Espresso</td><td>₹60</td></tr>
+				<tr><td>Cappuccino</td><td>₹90</td></tr>
+				<tr><td>Café Latte</td><td>₹100</td></tr>
+				<tr><td>Filter Coffee</td><td>₹50</td></tr>
+				<tr><td>Cold Coffee</td><td>₹80</td></tr>
+				<tr><th>Snacks</th><th></th></tr>
+				<tr><td>Veg Sandwich</td><td>₹70</td></tr>
+				<tr><td>Cheese Garlic Bread</td><td>₹80</td></tr>
+				<tr><td>Masala Fries</td><td>₹60</td></tr>
+				<tr><td>Paneer Wrap</td><td>₹90</td></tr>
+				<tr><th>Desserts</th><th></th></tr>
+				<tr><td>Chocolate Brownie</td><td>₹60</td></tr>
+				<tr><td>Muffin</td><td>₹50</td></tr>
+				<tr><td>Choco Lava Cake</td><td>₹80</td></tr>
+				<tr><th>Combos</th><th></th></tr>
+				<tr><td>Coffee + Sandwich</td><td>₹120</td></tr>
+				<tr><td>Coffee + Brownie</td><td>₹110</td></tr>
+			</table>
+		</main>
+	</div>
+
+	<div id="address-section" style="display:none">
+		<main>
+			<h2>Address & Location</h2>
+			<p><strong>Address:</strong><br>
+				Brew Haven Café<br>
+			4th Block, Jayanagar, Bengaluru 560041
+			</p>
+			<p><strong>Opening Hours:</strong><br>
+				Mon–Sun: 8:00 AM – 9:00 PM
+			</p>
+			<p><strong>Phone:</strong> <a href="tel:+919876543210" style="color:var(--green);text-decoration:none;">+91 98765 43210</a></p>
+			<div style="margin-top:1.5rem;">
+			<iframe src="https://www.google.com/maps?q=4th+Block,+Jayanagar,+Bengaluru&output=embed" width="100%" height="250" style="border:0;border-radius:12px;" allowfullscreen></iframe>
+			</div>
+		</main>
+	</div>
+
+	<div id="gallery-section" style="display:none">
+		<main>
+			<h2>Gallery</h2>
+			<div class="gallery">
+				<div>
+					<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Café Interior">
+					<div class="caption">A cozy corner for every mood</div>
+				</div>
+				<div>
+					<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" alt="Coffee Cup">
+					<div class="caption">Freshly brewed happiness</div>
+				</div>
+				<div>
+					<img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Friends at Café">
+					<div class="caption">Perfect spot for friends and work</div>
+				</div>
+				<div>
+					<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Warm Lights">
+					<div class="caption">Warm lights, warm hearts</div>
+				</div>
+				<div>
+					<img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=400&q=80" alt="Latte Art Coffee">
+					<div class="caption">Artistic latte designs you'll love</div>
+				</div>
+				<div>
+					<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80" alt="Dessert">
+					<div class="caption">Delectable desserts and sweet treats</div>
+				</div>
+			</div>
+		</main>
+	</div>
+
+	<div id="booking-section" style="display:none">
+		<main>
+			<h2>Book a Table</h2>
+			<form class="booking-form" id="bookingForm">
+				<input type="text" id="name" name="name" placeholder="Your Name" required>
+				<input type="tel" id="phone" name="phone" placeholder="Phone Number" required pattern="[0-9]{10}">
+				<input type="number" id="guests" name="guests" placeholder="Number of Guests" min="1" max="20" required>
+				<input type="datetime-local" id="datetime" name="datetime" required>
+				<button type="submit">Book Table</button>
+			</form>
+			<div class="success-message" id="bookingSuccess" style="display:none;">
+				Thank you for booking your table! We look forward to welcoming you at Brew Haven Café.
+			</div>
+		</main>
+	</div>
+
+	<script>
+		function showSection(section) {
+			document.getElementById('home-section').style.display = section === 'home' ? '' : 'none';
+			document.getElementById('menu-section').style.display = section === 'menu' ? '' : 'none';
+			document.getElementById('address-section').style.display = section === 'address' ? '' : 'none';
+			document.getElementById('gallery-section').style.display = section === 'gallery' ? '' : 'none';
+			document.getElementById('booking-section').style.display = section === 'booking' ? '' : 'none';
+			window.scrollTo(0, 0);
+		}
+		// Table booking form handler
+		document.getElementById('bookingForm')?.addEventListener('submit', function(e) {
+			e.preventDefault();
+			document.getElementById('bookingForm').style.display = 'none';
+			document.getElementById('bookingSuccess').style.display = '';
+		});
+	</script>
+</body>
+</html>

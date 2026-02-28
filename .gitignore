@@ -1,0 +1,84 @@
+<<<<<<< HEAD
+node_modules/
+/.env
+/client/node_modules/
+/server/node_modules/
+dist/
+.DS_Store
+.idea/
+.vscode/
+*.log
+=======
+# .gitignore
+# Git will ignore these files when committing
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# IDE
+.eclipse
+.project
+.settings/
+
+# Node/NPM (if you add npm in future)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Build Files (if you add build process in future)
+/dist/
+/build/
+/.next/
+/out/
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# OS Cache
+.cache
+.DS_Store
+Thumbs.db
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Log Files
+*.log
+logs/
+
+# Temporary Files
+temp/
+tmp/
+*.temp
+
+# IDE User Settings
+UserInterfaceState.xcuserstate
+xcUserData/
+
+# Dependencies (Python, if any)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Comments: Only track what we need
+# Keep: .gitignore, README.md, CONTRIBUTING.md, LICENSE, *.html, *.md, *.txt, *.json
+>>>>>>> 2f31c8c (CAFE WEBSITE)

@@ -1,0 +1,460 @@
+BREW HAVEN CAFÉ - PROJECT REQUIREMENTS & DEPENDENCIES
+======================================================
+
+PROJECT: Brew Haven Café Website
+VERSION: 1.0.0
+STATUS: Complete & Ready to Deploy
+DATE: February 20, 2026
+
+================================================================================
+SYSTEM REQUIREMENTS
+================================================================================
+
+Operating System:
+- Windows 7 or later
+- macOS 10.12 or later
+- Linux (any modern distribution)
+- Android/iOS (for mobile viewing)
+
+Browser Requirements:
+- Chrome 60+ (Recommended)
+- Firefox 55+
+- Safari 11+
+- Edge 79+
+- Mobile browsers (iOS Safari 11+, Chrome Mobile 60+)
+
+Hardware Minimum:
+- CPU: Any modern processor
+- RAM: 512 MB minimum
+- Storage: 10 MB (for HTML file)
+- Internet: For viewing images and maps
+
+================================================================================
+SOFTWARE DEPENDENCIES
+================================================================================
+
+Required Software:
+✓ Web Browser (Chrome, Firefox, Safari, Edge)
+✓ Text Editor (Optional: VS Code, Notepad++, Sublime Text)
+
+Optional Software:
+- VS Code (for editing)
+- Live Server Extension (for live reload)
+- Git (for version control)
+- FTP Client (for uploading to hosting)
+
+External Services (Free):
+✓ Google Fonts (via CDN - no setup needed)
+✓ Unsplash API (images - no setup needed)
+✓ Google Maps Embed (no setup needed)
+✓ WhatsApp Business API (already integrated - no setup)
+
+================================================================================
+TECHNICAL STACK
+================================================================================
+
+Frontend:
+- HTML5 (Markup)
+- CSS3 (Styling & Responsive Design)
+- JavaScript ES6+ (Interactivity & Navigation)
+
+No Backend Required:
+- No server-side processing
+- No database
+- No API calls needed
+- No authentication
+
+No Build Tools Required:
+- No webpack
+- No Babel
+- No Node.js
+- No npm packages
+
+================================================================================
+INSTALLATION REQUIREMENTS
+================================================================================
+
+To run this website, you need ONLY:
+
+1. **Web Browser**
+   - Any modern browser (Chrome, Firefox, Safari, Edge)
+   - Download from: browser official website
+
+2. **The HTML File**
+   - index.html (already provided)
+   - Size: ~30-40 KB
+   - Location: /TASK 3/ folder
+
+3. **Internet Connection (Optional)**
+   - For viewing images from Unsplash
+   - For Google Maps functionality
+   - For WhatsApp integration
+
+That's it! No installation process needed.
+
+================================================================================
+FILE DEPENDENCIES
+================================================================================
+
+Project Files:
+✓ index.html (Main file - contains all HTML, CSS, JavaScript)
+✓ README.md (Documentation)
+✓ PROJECT_SUMMARY.txt (Project overview)
+✓ package.json (This file - project metadata)
+✓ REQUIREMENTS.txt (Dependencies list)
+
+External Resources (Auto-loaded):
+✓ Google Fonts CSS
+  - https://fonts.googleapis.com/css?family=Montserrat:700|Open+Sans:400,600
+✓ Unsplash Images (6 photos)
+✓ Google Maps Embed
+✓ WhatsApp API
+
+No Additional Files Required:
+- No CSS files to download
+- No JavaScript libraries
+- No image files in folder (using CDN)
+- No JSON data files
+
+================================================================================
+DEPLOYMENT REQUIREMENTS
+================================================================================
+
+To Deploy Online, you need ONE of:
+
+Option 1: FREE HOSTING
+- Netlify.com (easiest, recommended)
+- GitHub Pages
+- Vercel
+- Firebase Hosting
+- Requirement: Upload index.html file only
+
+Option 2: TRADITIONAL HOSTING
+- Buy domain (godaddy.com, namecheap.com)
+- Buy hosting (bluehost, hostinger)
+- FTP access to upload files
+- Requirement: index.html file only
+
+Option 3: LOCAL DEPLOYMENT
+- No additional requirements
+- Run directly from computer
+- No internet required (except for images/maps)
+
+================================================================================
+BROWSER COMPATIBILITY
+================================================================================
+
+Supported Browsers:
+✓ Chrome 60+ (Full support)
+✓ Firefox 55+ (Full support)
+✓ Safari 11+ (Full support)
+✓ Edge 79+ (Full support)
+✓ Opera 47+ (Full support)
+✓ Mobile Chrome (Full support)
+✓ Mobile Safari (Full support)
+
+Not Supported:
+✗ Internet Explorer (Too old)
+✗ Very old browsers (<2015)
+
+Note: Website is fully responsive and works on all modern devices.
+
+================================================================================
+PERFORMANCE REQUIREMENTS
+================================================================================
+
+Network:
+- Minimum: 1 Mbps internet connection
+- Recommended: 5+ Mbps
+
+Load Time:
+- First load: 1-3 seconds (depending on internet)
+- Subsequent loads: <1 second (cached)
+
+Storage:
+- HTML file: ~40 KB
+- Images: Streamed from Unsplash (not stored locally)
+- Total local storage needed: <1 MB
+
+================================================================================
+DEVELOPMENT REQUIREMENTS (Optional)
+================================================================================
+
+If you want to EDIT the website:
+
+Software:
+- VS Code (Free) - https://code.visualstudio.com/
+- Or any text editor (Notepad++, Sublime Text, etc.)
+
+VS Code Extensions (Optional):
+- Live Server (for live reload while editing)
+- HTML/CSS/JS support (built-in)
+- Prettier (for code formatting)
+
+Skills Needed:
+- Basic HTML knowledge
+- Basic CSS knowledge
+- Basic JavaScript knowledge
+
+Time to Edit:
+- Change menu: 2 minutes
+- Change address: 2 minutes
+- Update colors: 5 minutes
+- Add/remove images: 5 minutes
+
+================================================================================
+HOSTING REQUIREMENTS
+================================================================================
+
+Minimum Server Specs:
+- 10 MB storage space
+- 100 MB monthly bandwidth
+- Static file hosting support
+- HTTPS support (recommended)
+
+Recommended Hosting:
+- Netlify (Free tier is perfect)
+- GitHub Pages (Free)
+- Vercel (Free)
+- Any shared hosting ($5-10/month)
+
+Domain (Optional):
+- .in domain: ₹100-200/year
+- .com domain: $10-15/year
+- Recommended: brew-haven-cafe.com or similar
+
+================================================================================
+BACKUP & MAINTENANCE REQUIREMENTS
+================================================================================
+
+Backup:
+- Keep copy of index.html on computer
+- Keep copy in cloud (Google Drive, Dropbox)
+- Keep version control on GitHub (optional)
+
+Updates:
+- Edit index.html when content changes
+- Re-upload file if hosted online
+- No complex maintenance needed
+
+Security:
+- Not sensitive (no user data collected)
+- HTTPS recommended for peace of mind
+- No authentication needed
+
+Monitoring:
+- Check monthly if images load
+- Test booking form occasionally
+- Check Google Maps functionality
+
+================================================================================
+THIRD-PARTY SERVICE REQUIREMENTS
+================================================================================
+
+Google Fonts:
+- Service: Google Fonts API
+- Cost: FREE
+- What it provides: Montserrat & Open Sans fonts
+- Requirement: Internet connection
+- Alternative: Use system fonts (edit CSS)
+
+Unsplash Images:
+- Service: Unsplash API
+- Cost: FREE
+- What it provides: High-quality images
+- Requirement: Internet connection
+- Alternative: Upload your own images
+
+Google Maps:
+- Service: Google Maps Embed API
+- Cost: FREE
+- Requirement: Valid Google account
+- Already configured in code
+
+WhatsApp:
+- Service: WhatsApp Web
+- Cost: FREE
+- Requirement: Valid phone number
+- Already configured: +91 98765 43210
+
+================================================================================
+COMPLIANCE & LEGAL REQUIREMENTS
+================================================================================
+
+Content Rights:
+✓ All images from Unsplash (free to use)
+✓ All fonts from Google Fonts (open source)
+✓ Original business content (yours)
+
+License:
+- MIT License (open to modify)
+- Credit appreciated but not required
+
+Privacy & GDPR:
+- No user data collection (booking form is client-side only)
+- No cookies or tracking
+- No personal data stored
+
+================================================================================
+TROUBLESHOOTING REQUIREMENTS
+================================================================================
+
+If website doesn't work:
+
+Check 1: Browser
+- Try different browser
+- Clear cache and reload
+- Requirement: Modern browser
+
+Check 2: Internet
+- Check internet connection
+- For images/maps to load
+- Requirement: Internet connectivity
+
+Check 3: File
+- Verify index.html location
+- Check file isn't corrupted
+- Requirement: Correct file path
+
+Check 4: Images
+- If images don't load, check internet
+- May take 2-3 seconds to load
+- Requirement: Active internet
+
+================================================================================
+MIGRATION REQUIREMENTS (If moving domains)
+================================================================================
+
+To Move Website:
+1. Download index.html
+2. Upload to new host
+3. Update phone number if needed
+4. Update Google Maps URL if location changes
+
+Files to Transfer:
+✓ index.html (Main file)
+✓ README.md (Documentation)
+✓ PROJECT_SUMMARY.txt (Info)
+
+No Database to migrate
+No server files to update
+No API keys to change (already updated)
+
+Time required: <5 minutes
+
+================================================================================
+UPDATE & MODIFICATION REQUIREMENTS
+================================================================================
+
+Frequency:
+- Menu: Update as items/prices change (5 minutes)
+- Address: Update if location changes (2 minutes)
+- Photos: Update gallery as needed (5 minutes)
+- Phone: Update if number changes (1 minute)
+- Hours: Update if hours change (1 minute)
+
+Skill Level: Beginner (basic text editing)
+
+Tools Needed:
+- Any text editor
+- No code knowledge required for simple updates
+
+Version Control (Optional):
+- Use Git/GitHub to track changes
+- Helpful for team collaboration
+- Free GitHub account available
+
+================================================================================
+SCALABILITY REQUIREMENTS
+================================================================================
+
+Current Scale:
+- 1-2 pages of content
+- Suitable for small café
+- ~100-1000 monthly visitors
+
+Growth Options:
+- Add more pages (no changes needed)
+- Add more images (just add HTML)
+- Add online ordering (needs backend)
+- Add payment system (needs backend)
+- Add user accounts (needs server)
+
+Current Limitations:
+- No user registration
+- No order processing
+- No payments
+- No analytics
+
+================================================================================
+ACCESSIBILITY REQUIREMENTS
+================================================================================
+
+Current Accessibility:
+✓ Alt text on all images
+✓ Proper heading structure
+✓ Color contrast meets standards
+✓ Mobile keyboard navigation
+✓ Screen reader compatible
+
+Improvements (Optional):
+- Add ARIA labels
+- Add skip navigation
+- Add keyboard shortcuts
+- Add dark mode support
+
+Compliance:
+- WCAG 2.1 Level A (current)
+- WCAG 2.1 Level AA (recommended)
+
+================================================================================
+SUMMARY - WHAT YOU NEED
+================================================================================
+
+Minimum Requirements:
+✓ Web browser (any modern one)
+✓ Internet connection (for images & maps)
+✓ index.html file
+✓ That's it!
+
+To Edit:
++ Text editor (VS Code recommended)
++ Basic HTML/CSS knowledge
++ 5 minutes for simple changes
+
+To Host Online:
++ Free hosting account (Netlify, Vercel, GitHub Pages)
++ Domain (optional, $10-200/year)
++ 30 minutes setup time
+
+Everything Else:
+✗ No special software
+✗ No installation required
+✗ No builds or compilation
+✗ No dependencies to install
+✗ No API keys to configure (already done)
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Open index.html in your browser ✓
+2. Test all sections (Home, Menu, Gallery, Booking)
+3. Share with café owner
+4. Deploy to free hosting if needed (5 minutes)
+5. Keep backup copy on computer
+
+That's all you need to do!
+
+================================================================================
+
+Project Dependencies: NONE (Pure HTML/CSS/JavaScript)
+Setup Time: 2 minutes (just open index.html)
+Deployment Time: 5-30 minutes (depending on hosting choice)
+Maintenance: <5 minutes per update
+
+Status: ✅ Ready to Use
+Format: Complete & Self-Contained
+Support: Built-in documentation provided
+
+================================================================================

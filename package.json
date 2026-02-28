@@ -1,0 +1,89 @@
+{
+<<<<<<< HEAD
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+=======
+  "name": "brew-haven-cafe-website",
+  "version": "1.0.0",
+  "description": "A complete, responsive website for Brew Haven Café - a local café in Bengaluru, India",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "build": "No build process needed - pure HTML/CSS/JS"
+  },
+  "keywords": [
+    "café",
+    "coffee",
+    "website",
+    "responsive",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "local-business"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/brew-haven-cafe"
+  },
+  "project": {
+    "businessName": "Brew Haven Café",
+    "location": "4th Block, Jayanagar, Bengaluru 560041",
+    "phone": "+91 98765 43210",
+    "hours": "Mon-Sun: 8:00 AM - 9:00 PM",
+    "targetAudience": [
+      "Students",
+      "Professionals",
+      "Friends & Couples"
+    ],
+    "features": [
+      "Responsive Design",
+      "Menu with Pricing",
+      "Gallery (6 Photos)",
+      "Table Booking",
+      "WhatsApp Integration",
+      "Google Maps",
+      "Mobile-Friendly"
+    ]
+  },
+  "deployment": {
+    "platform": "Any static hosting",
+    "options": [
+      "Netlify (Free)",
+      "GitHub Pages (Free)",
+      "Vercel (Free)",
+      "Traditional Web Hosting",
+      "Local/Desktop"
+    ]
+  },
+  "technologies": {
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript (Vanilla)"
+    ],
+    "externalResources": [
+      "Google Fonts (Montserrat, Open Sans)",
+      "Unsplash Images (Free)",
+      "Google Maps Embed",
+      "WhatsApp API"
+    ]
+  },
+  "dependencies": "None - Pure HTML/CSS/JavaScript with no external packages required",
+  "devDependencies": "Optional: VS Code, Live Server Extension",
+  "projectDate": "February 2026",
+  "status": "Complete & Ready for Deployment"
+>>>>>>> 2f31c8c (CAFE WEBSITE)
+}
